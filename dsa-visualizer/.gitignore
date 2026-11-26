@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets (none are used, but never commit them)
+.streamlit/secrets.toml
+.streamlit
+
+# Local accounts (never commit real user data)
+data/users.json
+data/*.lock
+data/*.tmp
+
+
+setup.cfg
+
